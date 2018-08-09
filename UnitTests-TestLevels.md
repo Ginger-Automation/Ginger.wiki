@@ -5,4 +5,5 @@ When developer want that his unit test WIP will be executed first
 
 Nightly - all the rest
 
-<img src="./Images/GingerLogo.png" width="64">
+
+
