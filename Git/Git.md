@@ -19,8 +19,7 @@ git config --global http.proxy http://genproxy:8080
 git config --global --unset http.proxy
 
 
-
-Tips for creating good commit messages
+## Tips for creating good commit messages
 The commit message content is more important that it may seem at ﬁrst sight. Git allows to add any kind of explanation for any change we made, without touching the source code, and we should always take advantage of this. For the message formatting, there’s an unwritten rule known as the50/72rule, which is so simple:
 • One ﬁrst line with a summary of no more than 50 characters. • Wrap the subsequent explanations in lines of no more than 72 characters.
 This is based on how Git formats the output when we are reviewing the history. 
