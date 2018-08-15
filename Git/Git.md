@@ -8,7 +8,7 @@ unable to access 'https://github.com/Ginger-Automation/Ginger/': Could not resol
 
 git config --global http.proxy MyHTTPPROXYURL
 
-Where MyHTTPPROXYURL is thr proxy URL
+Where MyHTTPPROXYURL is the proxy URL
 
 i.e.:
 
@@ -28,7 +28,10 @@ The ﬁrst thing that comes to mind to write are the changes that have been made
 which is not bad at all. But the commit object itself is a description of the changes that have been made in the source code. 
 To make the commit messages useful,you should always include the reason that motivated the changes.
 
-Add extension to VS
+## Visual Studio Git extension
 https://services.github.com/on-demand/windows/visual-studio
+
+
+
 
 
