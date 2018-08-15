@@ -8,7 +8,7 @@ unable to access 'https://github.com/Ginger-Automation/Ginger/': Could not resol
 
 git config --global http.proxy MyHTTPPROXYURL
 
-Where MyHTTPPROXYURL is thr proxy URL
+Where MyHTTPPROXYURL is the proxy URL
 
 i.e.:
 
