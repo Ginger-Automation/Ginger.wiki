@@ -57,5 +57,9 @@ Add Ui project
 
 <img src="./Images/Plugins/AddUIProject.png">
 
-
+# Create Ginger.PluginPackage.json
+Each Plugin package must have Ginger.PluginPackage.json in the root folder
+```
+{"Id":"GingerOfficePlugin","Version":"1.0.0"}
+```
 
