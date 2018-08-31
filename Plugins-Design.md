@@ -15,3 +15,15 @@ Plugins dll(s) are NOT loaded in Ginger process, they are executed on separate p
 
 Plugin folder: [PluginID][Version] i.e.: c:\users\MyName\Ginger\PluginPackages\PACT\1.0.0\
 
+installing Plugin as remote service requires only the plugin package which include GingerCoreNET to communicate
+the remote machine needs to have dotnet core 2.1+ installed, the plugin can be downloaded from Git, and run using CLI
+dotnet pluginfolder/starter.dll config.file
+config.file:
+StartService [NodeName] [Service ID] [GG Host] [GG Port]
+StartService "MyServie1" GG host: 1.2.3.4
+GG port: 15001
+NodeName: MyServie1
+
+Can start several services in same process
+
+
