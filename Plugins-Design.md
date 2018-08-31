@@ -13,3 +13,5 @@ user can select to re-download, which will delete the plugin folder and download
 
 Plugins dll(s) are NOT loaded in Ginger process, they are executed on separate process, this enables crash safety, faster execution and distributed executions in parallel, and also enable several different versions to be running in same machine, it also resolve Nuget version, .NET versions mix etc.
 
+Plugin folder: [PluginID][Version] i.e.: c:\users\MyName\Ginger\PluginPackages\PACT\1.0.0\
+
