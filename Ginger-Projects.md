@@ -1,5 +1,18 @@
 # Ginger Projects
 
+### Summary table
+------------------
+| | Project           | Contain                 | Exe/DLL      | .NET Target     |  References | Nugets | Notes |
+|-| --                | --                      | --           | --              | --          | --      | --      |
+|1|Ginger             |UI Windows/Pages         |EXE           | 4.6.1 Framework |             |	    |Main start Windows|
+|2|GingerCoreCommon   |RIs	                      |DLL| .NET Standards 2.0|	 | Minimal|
+|3|GingerCoreNET      |GingerGrid, GingerNode, Comm|DLL| .NET Standards 2.0|	  |
+|4|GingerCoreApp      |WorkSpace                   |DLL |.NET Standards 2.0|  | | used by Ginger, GingerConsole,Webify |
+|5|GingerControls     |UI Controls: Grid,ucButton  |DLL|	4.6.1 Framework  | | |
+|6|GingerUtils        |General SA utils:read files |DLL| .NET Standards 2.0|	  |
+|7|GingerConsole      | Ginger CLI                 |DLL| .NET Core 2.1 | | |Executable via dotnet Windows/Mac/Linux|
+
+
 # Ginger.exe  - Ginger IDE - The Main UI for users
 .NET 4.6.1
 ## Gigner WPF UI forms goes here
@@ -76,7 +89,7 @@ ucTreeView
 .NET 4.6.1
 
 
-# GingerPlugins.dll - Ginger plugins dll
+# GingerPlugins.dll - Ginger plugins dll - Separate Nuget
 .NET Standards 2.0
 - all plugins reference this projects
 
@@ -90,7 +103,7 @@ ucTreeView
 - Upload to Web service
 
 
-# GingerTestHelper.dll - Common function for testing
+# GingerTestHelper.dll - Common function for testing - separate Nuget
 *.NET Standard 2.0 *
 
 - GetTestResource()
