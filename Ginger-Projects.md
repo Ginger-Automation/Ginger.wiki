@@ -2,15 +2,14 @@
 
 ### Summary table
 ------------------
-| | Project           | Contain                 | Exe/DLL      | .NET Target     |  References | Nugets | Notes |
-|-| --                | --                      | --           | --              | --          | --      | --      |
-|1|Ginger             |UI Windows/Pages         |EXE           | 4.6.1 Framework |             |	    |Main start Windows|
-|2|GingerCoreCommon   |RIs	                      |DLL| .NET Standards 2.0|	 | Minimal|
-|3|GingerCoreNET      |GingerGrid, GingerNode, Comm|DLL| .NET Standards 2.0|	  |
-|4|GingerCoreApp      |WorkSpace                   |DLL |.NET Standards 2.0|  | | used by Ginger, GingerConsole,Webify |
-|5|GingerControls     |UI Controls: Grid,ucButton  |DLL|	4.6.1 Framework  | | |
-|6|GingerUtils        |General SA utils:read files |DLL| .NET Standards 2.0|	  |
-|7|GingerConsole      | Ginger CLI                 |DLL| .NET Core 2.1 | | |Executable via dotnet Windows/Mac/Linux|
+| | Project        | Contain                 | Exe/DLL      | .NET Target     |  References | Nugets | Notes |
+|-| --             | --                      | --           | --              | --          | --      | --      |
+|1|Ginger          |UI Windows/Pages                         |EXE           | 4.6.1 Framework |             |	    |Main start Windows|
+|2|GingerCoreCommon|All Repository Items                    |DLL| .NET Standards 2.0|	 | Minimal|
+|3|GingerCoreEngine|WorkSpace, GingerGrid, GingerNode, Comm, Utils|DLL| .NET Standards 2.0|	  | |was GingerCoreNET |
+|4|GingerControls  |UI Controls: Grid,ucButton  |DLL|	4.6.1 Framework  | | |
+|5|GingerConsole   | Ginger CLI                 |DLL| .NET Core 2.1 | | |Executable via dotnet Windows/Mac/Linux|
+|6|GingerWeb       | Ginger Web Server              |DLL| .NET Core 2.1 | | |Executable via dotnet Windows/Mac/Linux|
 
 
 # Ginger.exe  - Ginger IDE - The Main UI for users
