@@ -27,3 +27,15 @@ NodeName: MyServie1
 Can start several services in same process
 
 
+Plugin action parameter of supported types
+String
+Int
+List<T> - List<{class name}>  where class is complex type with properties
+
+Adding new type to action
+
+Adding list
+
+How to test
+
+
