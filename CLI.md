@@ -1,6 +1,8 @@
-# Running Ginger from CLI - Command Line Interface
+# Running Ginger using CLI
+### Command Line Interface
 
-Enable to create windows .bat file or shortcut which will start Ginger execution without loading Ginger UI
+Enable to create Windows .bat file or shortcut which will start Ginger execution without loading Ginger UI
+for example automatically open a solution select run set and environment and start executing
 
 Ginger will start in Console mode and based on the CLI arguments execute a set of commands 
 
